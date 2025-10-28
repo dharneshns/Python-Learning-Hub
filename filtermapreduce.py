@@ -1,0 +1,13 @@
+from functools import reduce
+
+nums = [2,4,3,5,7,6,8,10,13,12]
+
+evens = list(filter(lambda n : n % 2 == 0, nums))
+
+doubles = list(map(lambda n : n * 2, evens))
+
+print(doubles)
+
+sum = reduce(lambda a, b: a + b, doubles)
+
+print (sum)
